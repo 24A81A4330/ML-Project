@@ -1,0 +1,43 @@
+{
+  "name": "liblzma",
+  "version": "5.8.5",
+  "build": "hd9a3630_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "liblzma-5.8.5-hd9a3630_0.conda",
+  "md5": "8c0ec74b1204ba098ca729b0aa8e7130",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/liblzma-5.8.5-hd9a3630_0.conda",
+  "sha256": "f56c8d1f6e7ec1bc37642a5c9d00f161320130f0f496d9a552d8b4d3a548d601",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [
+    "xz 5.8.5.*"
+  ],
+  "license": "0BSD",
+  "timestamp": 1796411097976,
+  "size": 93368,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/liblzma-5.8.5-hd9a3630_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/liblzma-5.8.5-hd9a3630_0",
+  "files": [
+    "lib/liblzma.5.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/liblzma.5.dylib",
+        "path_type": "hardlink",
+        "sha256": "5ac0cc9be5736c3757d19525ab0896bed542a9632f6336f09140b2f660bd79ee",
+        "size_in_bytes": 201104,
+        "sha256_in_prefix": "5ac0cc9be5736c3757d19525ab0896bed542a9632f6336f09140b2f660bd79ee"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/liblzma-5.8.5-hd9a3630_0",
+    "type": 1
+  }
+}

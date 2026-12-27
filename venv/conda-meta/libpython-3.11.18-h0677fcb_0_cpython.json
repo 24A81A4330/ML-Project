@@ -1,0 +1,53 @@
+{
+  "name": "libpython",
+  "version": "3.11.18",
+  "build": "h0677fcb_0_cpython",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libpython-3.11.18-h0677fcb_0_cpython.conda",
+  "md5": "a90d7af2c5ca4346113e3fd0e9b1a501",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libpython-3.11.18-h0677fcb_0_cpython.conda",
+  "sha256": "9c535e6d26f9ea3890d4c0e72f5d0cc872ac0b4eba6687858899225f9708920f",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [],
+  "license": "Python-2.0",
+  "timestamp": 1793014648237,
+  "size": 1703674,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libpython-3.11.18-h0677fcb_0_cpython.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libpython-3.11.18-h0677fcb_0_cpython",
+  "files": [
+    "lib/libpython3.11.dylib",
+    "lib/libpython3.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libpython3.11.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/python-split_1793014036649/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "aa9f94cd6380cd0343a560078860e4c0a700927f65b1058c54505aee15221863",
+        "size_in_bytes": 6058768,
+        "sha256_in_prefix": "4a5e51af0ee9779f656fbb8e692863e03053b79f66bd0c116e0594c040a39ebd"
+      },
+      {
+        "_path": "lib/libpython3.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/python-split_1793014036649/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "bf04ae030d6851909eeec1b71bc853e9041af0c26278a6f7ca3838cb74b97924",
+        "size_in_bytes": 17872,
+        "sha256_in_prefix": "dd35a43c8a2a4dd7180172c1bd0b3563eec0ee3044a784363985a9d40fdb0547"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libpython-3.11.18-h0677fcb_0_cpython",
+    "type": 1
+  }
+}
